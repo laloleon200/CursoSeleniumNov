@@ -17,6 +17,7 @@ public class LoginTest extends BaseTest {
     @Test
     public void loginExitoso(){
         Logger.getAnonymousLogger().info("\n inicio del caso");
+        Logger.getAnonymousLogger().info("\n inicio del caso");
 
         LoginPage loginPage = new LoginPage(driver);
         loginPage.enterUsername("standard_user");
